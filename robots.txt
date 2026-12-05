@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://msingiventure.co.tz/sitemap.xml
